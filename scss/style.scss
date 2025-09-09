@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+body{
+    font-family: "Kumbh Sans", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0px 1px;
+}
+
+nav{
+    .container{
+        .navbar{
+            max-width: 1110px;
+            margin: 0 auto;
+            margin-top: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .navbar_text{
+                max-width: 591px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                .menu{
+                    display: none;
+                }
+                ul{
+                    display: flex;
+                    li{
+                        font-family: Kumbh Sans;
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        color: #69707D;
+                        margin-right: 32px;
+                        list-style-type: none;
+                        cursor: pointer;
+                    }
+                }
+            }
+            .img_box{
+                display: flex;
+                align-items: center;
+                .karzinka{
+                    cursor: pointer;
+                }
+                .person{
+                    max-width: 50px;
+                    height: 50px;
+                    margin-left: 46px;
+                }
+            }
+        }
+        .line{
+            max-width: 1110px;
+            margin: 0 auto;
+            margin-top: 34px;
+            border-bottom: 1px solid #E4E9F2;
+        }
+    }
+}
+
+header{
+    .container{
+        .wrapper{
+            max-width: 1012px;
+            margin: 0 auto;
+            margin-top: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .wrapper_img{
+                max-width: 445px;
+                .logo5{
+                    display: none;
+                }
+                .wrapper_img_mini{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding-top: 32px;
+                }
+            }
+            .wrapper_item{
+                max-width: 445px;
+                p{
+                    font-family: Kumbh Sans;
+                    font-weight: 700;
+                    font-size: 13px;
+                    line-height: 100%;
+                    letter-spacing: 2px;
+                    text-transform: uppercase;
+                    color: #FF7E1B;
+                    margin-bottom: 27px;
+                }
+                h1{
+                    font-family: Kumbh Sans;
+                    font-weight: 700;
+                    font-size: 44px;
+                    line-height: 48px;
+                    letter-spacing: 0px;
+                    color: #1D2026;
+                    margin-bottom: 32px;
+                }
+                span{
+                    font-family: Kumbh Sans;
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 0px;
+                    color: #69707D;
+                }
+                .text{
+                    max-width: 173px;
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                    margin-top: 24px;
+                    h4{
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 28px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        color: #1D2026;
+                        margin-bottom: 10px;
+                        margin-right: 16px; 
+                    }
+                    button{
+                        padding: 7px 8px;
+                        border: none;
+                        outline: none;
+                        background-color: #FFEEE2;
+                        border-radius: 6px;
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        color: #FF7E1B;
+                    }
+                    p{
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: 0px;
+                        text-decoration: line-through;
+                        color: #B6BCC8;
+                        
+                    }
+                }
+                .buttons{
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    button{
+                        padding: 22px 16px;
+                        border: none;
+                        outline: none;
+                        background-color: #F6F8FD;
+                        border-radius: 10px;
+                        .minus{
+                            margin-right: 45px;
+                        }
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        color: #1D2026;
+                        .plus{
+                            margin-left: 45px;
+                        }
+                    }
+                    .buttonn{
+                        button{
+                            padding: 18px 76px;
+                            border: none;
+                            outline: none;
+                            background-color: #FF7E1B;
+                            border-radius: 10px;
+                            img{
+                                margin-right: 15px;
+                            }
+                            font-family: Kumbh Sans;
+                            font-weight: 700;
+                            font-size: 16px;
+                            line-height: 100%;
+                            letter-spacing: 0px;
+                            color: #FFFFFF;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:1115px){
+    nav{
+        .container{
+            .navbar{
+                .navbar_text{
+                    max-width: 166px;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    .menu{
+                        display: block;
+                    }
+                    ul{
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media(max-width:915px){
+    header{
+        .container{
+            .wrapper{
+                flex-direction: column;
+                row-gap: 24px;
+                .wrapper_img{
+                    .logo5{
+                        display: block;
+                    }
+                    .haeder_img1{
+                        display: none;
+                    }
+                    .wrapper_img_mini{
+                        display: none;
+                    }
+                }
+                .wrapper_item{
+                    max-width: 327px;
+                    h1{
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 28px;
+                        line-height: 32px;
+                        letter-spacing: 0px;
+                    }
+                    span{
+                        font-family: Kumbh Sans;
+                        font-weight: 400;
+                        font-size: 15px;
+                        line-height: 25px;
+                        letter-spacing: 0px;
+                    }
+                    .text{
+                        max-width: 327px;
+                        display: flex;
+                        align-items: center;
+                        margin-bottom: 26px;
+                        p{
+                            margin-left: 90px;
+                        }
+                    }
+                    .buttons{
+                         flex-direction: column;
+                        row-gap: 16px;
+                        padding: 22px 24px;
+                        .minus{
+                            margin-right: 122px;
+                        }
+                        font-family: Kumbh Sans;
+                        font-weight: 700;
+                        font-size: 16px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        .plus{
+                            margin-left: 122px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
